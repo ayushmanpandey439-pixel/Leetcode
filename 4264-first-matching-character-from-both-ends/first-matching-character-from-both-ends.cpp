@@ -4,12 +4,12 @@ public:
         int a = 0;
         int b = s.size() - 1;
         while(a<=b){
-            if(s[a] != s[b]){
+            if(s[a] == s[b]){
+                return a;
+            }
+            else if(s[a] != s[b]){
                 a++;
                 b--;
-            }
-            else if(s[a] == s[b]){
-                return a;
             }
         }
         return -1;
